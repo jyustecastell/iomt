@@ -1,0 +1,8 @@
+13 lots verificats i confirmats, 0 pendents
+1000..3601000 ms | integritat correcta, rang complet | 3885 lectures, 15 intents fallits, 8 heartbeats | 175572 bytes
+  Mòbil | 3900 intents, 0 absents, 0 alertes, cobertura indeterminada = false
+902000..1199000 ms | integritat correcta, rang complet | 0 lectures, 0 intents fallits, 4 heartbeats | 883 bytes
+  Mòbil | 0 intents, 0 absents, 0 alertes, cobertura indeterminada = false
+902000..905000 ms | integritat correcta, rang complet | 0 lectures, 0 intents fallits, 0 heartbeats | 521 bytes
+  Mòbil | 0 intents, 0 absents, 0 alertes, cobertura indeterminada = false
+3599000..3602000 ms | cobertura pendent, darrera evidència a 3601000 ms
